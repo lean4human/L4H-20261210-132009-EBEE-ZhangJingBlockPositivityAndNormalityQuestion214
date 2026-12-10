@@ -24,6 +24,30 @@
           "value": "本题把定理 2.3 中的幂函数换成满足一个标量乘积恒等式和两个序关系的函数，问分块矩阵的半正定性能否仍然刻画正规性。"
         }
       },
+      "review": {
+        "boundary_cases": "The product and lower-range premises include zero, and both order premises apply at one. Singular matrices are included. The natural-number indexing admits the trivial empty-matrix instance in dimension zero.",
+        "correspondence": {
+          "conclusion": "The target asks for both implications between positive semidefiniteness of the displayed block and equality of the two adjoint products.",
+          "correspondence": "The frozen Lean definition quantifies over the admissible functions, dimension, and matrix, then uses the adjoint, square root, functional calculus, block constructor, and biconditional in the indicated order.",
+          "definitions": "Section 1 defines the adjoint, matrix modulus, semidefinite order, and normality. Spectral evaluation applies the two real functions to the eigenvalues of the positive semidefinite modulus.",
+          "hypotheses": "The scalar identity applies on the nonnegative reals, the order f ≥ g applies on [1, ∞), and the order g ≥ f applies on [0, 1]. Every stated endpoint is included.",
+          "reviewer": "site-review-3vgDSdzXbMczxG_LaJ78v8vCMcGlSH0O-vIV0Ly370Q",
+          "scope": "This is the general Question 2.14 on printed page 601. The preceding paragraph motivates it with the power-function range from one half to one, and Theorem 2.3 concerns its own stated power range.",
+          "source_statement": "The journal text on printed page 601, Question 2.14, asks whether the stated block is positive semidefinite if and only if the matrix is normal under the three scalar conditions."
+        },
+        "dependencies": "The proposition depends on Mathlib matrix and real functional calculus definitions. Functional calculus is available on the finite real spectrum of the Hermitian modulus, and the fixed refutation enters only through the solution.",
+        "domains": "Here M_n consists of square complex matrices. The real functions are represented on all of ℝ, and their values at negative arguments are immaterial because every premise and the spectrum of the modulus use nonnegative arguments.",
+        "evidence": {
+          "audit_sha256": "45439ec3253a2c481c337cfee642b109f793ca8113990ff143240022612496e1",
+          "owner_pull_request": 1,
+          "proposal_sha256": "63560db22ea3fb03a34fcaed6ce8c3de497891bcbd525af7301cf809bd665e1d"
+        },
+        "nonvacuity": "The identity function for both f and g satisfies all three scalar conditions. Finite square complex matrices exist, and the fixed upstream result supplies an admissible pair and a two-dimensional matrix.",
+        "preparer": "site-publication-3467106fd266cfbd1bd756e27e4bc5e156336745",
+        "reviewer": "site-review-3vgDSdzXbMczxG_LaJ78v8vCMcGlSH0O-vIV0Ly370Q",
+        "source_sha256": "53e2167a9a3f0b637162295cf06b1c2fad397f898c8f44604b28a562e3b3f59b",
+        "target_digest": "769cc45089811ba82555b865959e81f761be4ff4cf50b1f66f4b01aee4af3b1d"
+      },
       "source": {
         "authors": [
           "Feng Zhang",
@@ -35,7 +59,7 @@
         "revision": "3467106fd266cfbd1bd756e27e4bc5e156336745",
         "sha256": "53e2167a9a3f0b637162295cf06b1c2fad397f898c8f44604b28a562e3b3f59b"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "769cc45089811ba82555b865959e81f761be4ff4cf50b1f66f4b01aee4af3b1d"
     }
   }
