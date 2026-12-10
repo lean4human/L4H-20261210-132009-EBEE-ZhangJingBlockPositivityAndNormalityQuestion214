@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261210-132009-EBEE-ZhangJingBlockPositivityAndNormalityQuestion214",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Let $f,g\\colon\\mathbb{R}\\to\\mathbb{R}$ satisfy the following conditions for all real $x$ in the indicated ranges.\n\n$$\n\\begin{aligned}\nf(x)g(x)&=x^2 && (x\\ge 0),\\\\\nf(x)&\\ge g(x) && (x\\ge 1),\\\\\ng(x)&\\ge f(x) && (0\\le x\\le 1).\n\\end{aligned}\n$$\n\nFor every $n\\in\\mathbb{N}$ and every complex $n\\times n$ matrix $A$, is the following equivalence true?\n\n$$\n\\begin{pmatrix}\nf(|A|) & A^*\\\\\nA & g(|A|)\n\\end{pmatrix}\\succeq 0\n\\quad\\Longleftrightarrow\\quad A^*A=AA^*.\n$$\n\nHere $A^*$ is the conjugate transpose, $|A|=(A^*A)^{1/2}$ is the positive semidefinite square root, and $f(|A|)$ and $g(|A|)$ are defined by applying $f$ and $g$ to its eigenvalues via the spectral functional calculus. The left side asserts positive semidefiniteness, and the right side asserts that $A$ is normal.",
+          "title": "Zhang–Jing Question 2.14 on Block Positivity and Matrix Normality",
+          "value": "The question asks whether block positivity still characterizes normality when the powers in Theorem 2.3 are replaced by functions constrained by a scalar product identity and two order inequalities."
+        },
+        "zh": {
+          "statement": "设 $f,g\\colon\\mathbb{R}\\to\\mathbb{R}$，并且对各式所列范围内的所有实数 $x$ 满足以下条件。\n\n$$\n\\begin{aligned}\nf(x)g(x)&=x^2 && (x\\ge 0),\\\\\nf(x)&\\ge g(x) && (x\\ge 1),\\\\\ng(x)&\\ge f(x) && (0\\le x\\le 1).\n\\end{aligned}\n$$\n\n对任意 $n\\in\\mathbb{N}$ 及任意 $n\\times n$ 复矩阵 $A$，下列等价关系是否成立？\n\n$$\n\\begin{pmatrix}\nf(|A|) & A^*\\\\\nA & g(|A|)\n\\end{pmatrix}\\succeq 0\n\\quad\\Longleftrightarrow\\quad A^*A=AA^*.\n$$\n\n其中 $A^*$ 为共轭转置，$|A|=(A^*A)^{1/2}$ 为半正定平方根。通过谱函数演算在 $|A|$ 的各特征值上应用 $f$ 和 $g$，分别得到 $f(|A|)$ 和 $g(|A|)$。等价关系左侧表示分块矩阵半正定，右侧表示 $A$ 正规。",
+          "title": "Zhang–Jing 第 2.14 问：分块矩阵的半正定性与矩阵正规性",
+          "value": "本题把定理 2.3 中的幂函数换成满足一个标量乘积恒等式和两个序关系的函数，问分块矩阵的半正定性能否仍然刻画正规性。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Feng Zhang",
+          "Hefang Jing"
+        ],
+        "locator": "§2, Question 2.14, printed p. 601 (PDF p. 7). The notation and definition of normality are in §1, p. 595.",
+        "path": "README.md",
+        "prior_credit": "Feng Zhang and Hefang Jing posed the question. Their Theorem 2.3 proves the equivalence for the stated power functions when the exponent parameter lies between zero and one half. The cited TrureTuring declaration refutes the general equivalence.",
+        "revision": "3467106fd266cfbd1bd756e27e4bc5e156336745",
+        "sha256": "53e2167a9a3f0b637162295cf06b1c2fad397f898c8f44604b28a562e3b3f59b"
+      },
+      "state": "preparing",
+      "target_digest": "769cc45089811ba82555b865959e81f761be4ff4cf50b1f66f4b01aee4af3b1d"
+    }
+  }
 }
