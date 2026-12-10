@@ -1,0 +1,109 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "An arbitrary function on the nonnegative axis can be extended to the real line, and the extension is immaterial at negative arguments.",
+      "clause": "real-functions",
+      "conclusion": "Each admissible pair is tested against the same matrix biconditional in every finite dimension.",
+      "definitions": "The functions are real-valued, so their values in the scalar inequalities use the real linear order.",
+      "dependencies": "The evaluations in the block depend only on the restrictions of the functions to the spectrum of the modulus.",
+      "hypotheses": "The three clauses constrain their values only on the specified subsets of the nonnegative real axis.",
+      "nonvacuity": "The two identity functions form an admissible pair on the full real domain.",
+      "quantifiers": "Both functions are universally bound before the three quantified scalar premises and the matrix variables.",
+      "scope_and_credit": "The function domain makes explicit the real-variable interpretation of the conditions in Zhang and Jing’s Question 2.14.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The range contains zero, where the product is zero, and one, where the product is one.",
+      "clause": "scalar-product",
+      "conclusion": "The product identity is a premise of the biconditional for the same pair of functions that appear in the block.",
+      "definitions": "The scalar formula multiplies the two real function values and compares their product with the real square.",
+      "dependencies": "The expression uses real multiplication and the natural power two, with the argument type inferred from f and g.",
+      "hypotheses": "The premise is an equality on the whole nonnegative axis and gives no condition for a negative argument.",
+      "nonvacuity": "With both functions equal to the identity, the scalar product is exactly the square at each argument.",
+      "quantifiers": "The first premise holds for every real x for which zero is less than or equal to x.",
+      "scope_and_credit": "The product identity and inclusive range are stated in Question 2.14 on printed page 601.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At x = 1 both order premises apply and force f(1) = g(1).",
+      "clause": "upper-range-order",
+      "conclusion": "This order relation is one of the scalar premises for the block-positivity and normality equivalence.",
+      "definitions": "The manuscript order f(x) ≥ g(x) is written as g x ≤ f x with the same ordering of values.",
+      "dependencies": "The symbols ≥ and ≤ express the same real order with their operands exchanged.",
+      "hypotheses": "Every real x in the closed upper range beginning at one must satisfy the indicated inequality.",
+      "nonvacuity": "The identity pair satisfies the upper-range order everywhere by equality.",
+      "quantifiers": "The second premise applies universally to a real argument satisfying one less than or equal to x.",
+      "scope_and_credit": "Question 2.14 states this order on the upper interval for the general functions f and g.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The comparisons are weak at both endpoints, and the order at one agrees with the equality forced by the upper-range condition.",
+      "clause": "lower-range-order",
+      "conclusion": "The lower-range order supplies the third scalar premise before the matrix quantifiers.",
+      "definitions": "The manuscript order g(x) ≥ f(x) is the Lean inequality f x ≤ g x.",
+      "dependencies": "Two successive implication premises express the conjunction of the lower and upper bounds on the same real number.",
+      "hypotheses": "Both hypotheses on x precede the order relation, which restricts it to the closed interval from zero to one.",
+      "nonvacuity": "The identity pair satisfies the lower-range order at every point including both endpoints.",
+      "quantifiers": "One universally quantified real x is bound subject to both of the indicated inequalities.",
+      "scope_and_credit": "This lower-range relation is the third scalar condition of Question 2.14 as printed.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Dimension zero contributes the empty-matrix case, where the block is positive semidefinite and the two products coincide.",
+      "clause": "matrix-domain",
+      "conclusion": "Both sides of the proposed equivalence concern the very same matrix A in the chosen dimension.",
+      "definitions": "The use of Fin n for rows and columns is a coordinatization of the paper’s M_n, defined in Section 1.",
+      "dependencies": "The definitions use finite indexed matrices over the complex numbers, with dimension encoded by the index type.",
+      "hypotheses": "The complex entries of A are unrestricted within its square matrix type, including matrices with a zero singular value.",
+      "nonvacuity": "The chosen matrix type includes all two-by-two complex matrices used by the fixed refutation.",
+      "quantifiers": "After the scalar premises, the Lean definition binds every finite dimension and every complex square matrix of that dimension.",
+      "scope_and_credit": "The original matrix class is specified in Section 1 on page 595 and invoked in Question 2.14 on page 601.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The square root is defined for singular matrices and functional calculus includes the eigenvalue zero whenever it occurs.",
+      "clause": "adjoint-modulus-and-calculus",
+      "conclusion": "Applying f and g by real functional calculus to this modulus produces the two diagonal blocks of the matrix in the question.",
+      "definitions": "Aᴴ is the conjugate transpose, and CFC.sqrt takes the positive square root of the product Aᴴ * A in the source order.",
+      "dependencies": "The Hermitian modulus has finite real spectrum. Every real function restricts to a continuous function there, permitting evaluation without a global continuity premise.",
+      "hypotheses": "The adjoint product is positive semidefinite for any complex square matrix, so its square root has nonnegative real spectrum.",
+      "nonvacuity": "The zero matrix in positive dimension has modulus zero, so spectral evaluation is meaningful even at that extreme.",
+      "quantifiers": "The adjoint, modulus, and both functional evaluations are formed for each of the universally quantified matrices and each admissible function pair.",
+      "scope_and_credit": "The modulus and adjoint are from Section 1 on page 595, and the two spectral evaluations interpret the notation of Question 2.14.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The weak comparison allows singular positive semidefinite blocks, including the zero block in the empty dimension.",
+      "clause": "block-positivity",
+      "conclusion": "The predicate PosSemidef expresses Hermitian positive semidefiniteness, agreeing with the source order comparison to zero.",
+      "definitions": "The four arguments of fromBlocks are the upper-left, upper-right, lower-left, and lower-right entries in exactly the displayed order.",
+      "dependencies": "The block is indexed by the sum of two copies of Fin n, and the matrix positivity predicate uses the complex matrix order.",
+      "hypotheses": "The three scalar premises constrain the functions and positive semidefiniteness of the block itself is the left side of the question.",
+      "nonvacuity": "For the identity scalar pair and a positive-dimensional identity matrix, the block has four identity entries and is a Gram matrix.",
+      "quantifiers": "The positivity predicate concerns the single block built from the current matrix and its chosen scalar functions.",
+      "scope_and_credit": "The block and its semidefinite condition reproduce the display in Question 2.14 on printed page 601.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The equation also applies to singular and empty matrices, without any invertibility or strict positivity premise.",
+      "clause": "normality-biconditional",
+      "conclusion": "The Lean biconditional retains both implications, from block positivity to normality and from normality to block positivity.",
+      "definitions": "Section 1 defines normality by the equality of the conjugate-transpose product and the product in reverse order.",
+      "dependencies": "The biconditional uses matrix equality and PosSemidef, while the refutation is attested separately by the fixed TrureTuring declaration.",
+      "hypotheses": "The scalar identity and both order inequalities are the only non-type premises of the proposed equivalence.",
+      "nonvacuity": "The fixed upstream declaration uses an admissible pair and a nonnormal two-by-two matrix with a positive semidefinite block.",
+      "quantifiers": "The biconditional is inside the universal function and matrix binders and follows all three scalar premises.",
+      "scope_and_credit": "The biconditional belongs to Zhang and Jing’s Question 2.14. The refutation of its universal assertion is the subsequent TrureTuring result.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "63560db22ea3fb03a34fcaed6ce8c3de497891bcbd525af7301cf809bd665e1d",
+  "repository": "lean4human/L4H-20261210-132009-EBEE-ZhangJingBlockPositivityAndNormalityQuestion214",
+  "reviewer_operation": "site-review-3vgDSdzXbMczxG_LaJ78v8vCMcGlSH0O-vIV0Ly370Q",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The eight anchored clauses account for the real functions, all three scalar conditions, the finite complex matrix quantifiers, the adjoint and modulus, both diagonal functional evaluations, the ordered block, and both implications of the normality criterion. Question 2.14 on printed page 601 is the general statement. The power-function question in the preceding paragraph has its own stated range and is tracked separately.",
+  "source_digest": "53e2167a9a3f0b637162295cf06b1c2fad397f898c8f44604b28a562e3b3f59b",
+  "target_id": "proposition"
+}
